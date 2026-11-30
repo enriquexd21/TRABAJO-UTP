@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alicorp S.A.A. | Cadena de Abastecimiento y Gestión Logística</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Barra de Navegación Corporativa -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="brand">
+        <span class="brand-leaf"></span>
+        <span class="brand-text">alicorp</span>
+        <span class="brand-tag">Supply Chain &amp; Logistics</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#empresa">Empresa</a>
+        <a href="#cadena">Cadena de Valor</a>
+        <a href="#simulador">Simulador KPI</a>
+        <a href="#equipo">Equipo UTP</a>
+        <a href="#conclusiones" class="btn-nav">Conclusiones</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Empresarial -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="badge">INGENIERÍA INDUSTRIAL • UTP</span>
+        <h1>Cadena de Abastecimiento y Gestión Logística de <span>Alicorp</span></h1>
+        <p>
+          Análisis integral del flujo operativo desde el aprovisionamiento de materias primas hasta la entrega al consumidor final, optimizando costos, tiempos y niveles de servicio.
+        </p>
+        <div class="hero-actions">
+          <a href="#cadena" class="btn btn-primary">Explorar Flujo de 5 Etapas</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <strong>+150</strong>
+            <span>Marcas propias</span>
+          </div>
+          <div class="metric-item">
+            <strong>4</strong>
+            <span>Unidades de negocio</span>
+          </div>
+          <div class="metric-item">
+            <strong>5</strong>
+            <span>Etapas integradas</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-card">
+          <div class="visual-header">
+            <span class="dot red"></span>
+            <span class="dot green"></span>
+            <span class="dot gray"></span>
+            <small>Mapa de Flujo Integrado</small>
+          </div>
+          <img
+            src="assets/diagrama-flujo.jpg"
+            alt="Diagrama de flujo de la cadena de suministro de Alicorp"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="img-fallback">
+            <strong>Flujo Integrado Alicorp S.A.A.</strong>
+            <span>1. Materia Prima → 2. Producción → 3. Almacenamiento → 4. Traslado → 5. Entrega</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Perfil Corporativo y Unidades de Negocio -->
+  <section id="empresa" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">PERFIL CORPORATIVO</span>
+        <h2>¿Qué es Alicorp S.A.A.?</h2>
+        <p>
+          Fundada en 1956 y vinculada al Grupo Romero, es una de las compañías líderes de bienes de consumo masivo y alimentos en Latinoamérica, fabricando y comercializando soluciones para hogares, negocios e industrias.
+        </p>
+      </div>
+
+      <div class="units-grid">
+        <article class="unit-card">
+          <div class="unit-icon">🛒</div>
+          <h3>Consumo Masivo</h3>
+          <p>Productos líderes para el hogar peruano y regional.</p>
+          <span class="unit-brands">Primor • Don Vittorio • AlaCena • Bolívar • Sapolio</span>
+        </article>
+
+        <article class="unit-card">
+          <div class="unit-icon">🏭</div>
+          <h3>Alicorp Soluciones (B2B)</h3>
+          <p>Insumos especializados y asesoría técnica para negocios.</p>
+          <span class="unit-brands">Panaderías • Restaurantes • Industrias</span>
+        </article>
+
+        <article class="unit-card">
+          <div class="unit-icon">🐟</div>
+          <h3>Acuicultura (Vitapro)</h3>
+          <p>Nutrición avanzada y soluciones para el sector acuícola.</p>
+          <span class="unit-brands">Alimento balanceado para camarones y peces</span>
+        </article>
+
+        <article class="unit-card">
+          <div class="unit-icon">🌾</div>
+          <h3>Molienda</h3>
+          <p>Procesamiento agroindustrial de granos a gran escala.</p>
+          <span class="unit-brands">Soya y girasol en la región</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flujo Interactivo de 5 Etapas (Secuencia Exacta) -->
+  <section id="cadena" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">GESTIÓN DE PROCESOS</span>
+        <h2>Secuencia de la Cadena de Abastecimiento</h2>
+        <p>Haz clic en cada etapa para inspeccionar actividades clave, casos prácticos y controles de Ingeniería Industrial.</p>
+      </div>
+
+      <!-- Barra de Pasos Interactiva -->
+      <div class="pipeline-nav" role="tablist" aria-label="Etapas de la cadena de suministro">
+        <button class="step-btn active" data-step="0" role="tab" aria-selected="true">
+          <span class="step-num">01</span>
+          <span class="step-title">Materia Prima</span>
+        </button>
+        <div class="step-arrow">→</div>
+        <button class="step-btn" data-step="1" role="tab" aria-selected="false">
+          <span class="step-num">02</span>
+          <span class="step-title">Producción</span>
+        </button>
+        <div class="step-arrow">→</div>
+        <button class="step-btn" data-step="2" role="tab" aria-selected="false">
+          <span class="step-num">03</span>
+          <span class="step-title">Almacenamiento</span>
+        </button>
+        <div class="step-arrow">→</div>
+        <button class="step-btn" data-step="3" role="tab" aria-selected="false">
+          <span class="step-num">04</span>
+          <span class="step-title">Traslado</span>
+        </button>
+        <div class="step-arrow">→</div>
+        <button class="step-btn" data-step="4" role="tab" aria-selected="false">
+          <span class="step-num">05</span>
+          <span class="step-title">Entrega</span>
+        </button>
+      </div>
+
+      <!-- Panel Dinámico de Detalle -->
+      <div class="stage-detail-card" id="stageDetail">
+        <!-- Se renderiza dinámicamente con JS -->
+      </div>
+
+      <div class="pipeline-controls">
+        <button class="btn btn-outline" id="prevStep">← Etapa Anterior</button>
+        <span class="step-indicator" id="stepCounter">Etapa 1 de 5</span>
+        <button class="btn btn-primary" id="nextStep">Siguiente Etapa →</button>
+      </div>
+    </div>
+  </section>
+
+  
+
+<!-- Equipo de Investigación (UTP) -->
+  <section id="equipo" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">UNIVERSIDAD TECNOLÓGICA DEL PERÚ</span>
+        <h2>Integrantes del Grupo</h2>
+        <p>Equipo de Ingeniería Industrial responsable del análisis de la cadena de abastecimiento de Alicorp.</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="member-card">
+          <div class="avatar-wrap">
+            <img
+              src="DAYANA .jpeg"
+              alt="Aspajo Marin, Dayana Alexandra"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="avatar-fallback">DA</div>
+          </div>
+          <span class="member-role">Integrante 01</span>
+          <h3>ASPAJO MARIN, DAYANA ALEXANDRA.</h3>
+          <p>Materia Prima y Aprovisionamiento</p>
+        </div>
+
+        <div class="member-card">
+          <div class="avatar-wrap">
+            <img
+              src="Foto Enrique Camposano.jpg"
+              alt="Camposano Callata, Luis Enrique Alexander"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="avatar-fallback">LE</div>
+          </div>
+          <span class="member-role">Integrante 02</span>
+          <h3>CAMPOSANO CALLATA, LUIS ENRIQUE ALEXANDER.</h3>
+          <p>Producción y Almacenamiento</p>
+        </div>
+
+        <div class="member-card">
+          <div class="avatar-wrap">
+            <img
+              src="CAMILO .jpeg"
+              alt="Camiloaga Ramos, Luis Arturo"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="avatar-fallback">LA</div>
+          </div>
+          <span class="member-role">Integrante 03</span>
+          <h3>CAMILOAGA RAMOS, LUIS ARTURO.</h3>
+          <p>Traslado y Gestión de Flota</p>
+        </div>
+
+        <div class="member-card">
+          <div class="avatar-wrap">
+            <img
+              src="ANJHELY.jpeg"
+              alt="Caceres Gamarra, Anjhely Sofia"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="avatar-fallback">AS</div>
+          </div>
+          <span class="member-role">Integrante 04</span>
+          <h3>CACERES GAMARRA, ANJHELY SOFIA.</h3>
+          <p>Entrega y Nivel de Servicio</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusiones con Imagen Grupal -->
+  <section id="conclusiones" class="section">
+    <div class="container conclusion-grid">
+      <div class="conclusion-content">
+        <span class="section-kicker">CIERRE EJECUTIVO</span>
+        <h2>Conclusiones de la Cadena de Valor</h2>
+        <ul class="conclusion-list">
+          <li>
+            <strong>Interdependencia Operativa:</strong> Las cinco etapas (<em>Materia Prima, Producción, Almacenamiento, Traslado y Entrega</em>) funcionan como un sistema integrado donde el desempeño de cada eslabón condiciona al siguiente.
+          </li>
+          <li>
+            <strong>Eficiencia y Trazabilidad:</strong> La planificación de inventarios en centros de distribución y la optimización de rutas reducen mermas, tiempos muertos y sobrecostos logísticos.
+          </li>
+          <li>
+            <strong>Enfoque al Consumidor:</strong> No basta con fabricar productos de alta calidad; la ventaja competitiva de Alicorp radica en garantizar disponibilidad oportuna en supermercados, mayoristas y bodegas.
+          </li>
+        </ul>
+        <div class="key-takeaway">
+          <strong>Idea Clave:</strong> "La excelencia industrial se logra cuando abastecimiento, manufactura y distribución operan de forma sincronizada hacia el cliente final."
+        </div>
+      </div>
+
+      <div class="conclusion-photo">
+        <div class="photo-frame">
+          <img
+            src="WhatsApp Image 2026-11-29 at 11.42.56 PM.jpeg"
+            alt="Integrantes del grupo presentando conclusiones en Alicorp"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="img-fallback">
+            <strong>Equipo UTP • Alicorp S.A.A.</strong>
+            <span>Coloca tu foto grupal en <code>assets/equipo-alicorp.jpg</code></span>
+          </div>
+          <div class="photo-caption">
+            Presentación de Conclusiones • Ingeniería Industrial (UTP)
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Corporativo -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong>alicorp</strong> • Caso de Estudio Académico de Cadena de Abastecimiento
+      </div>
+      <div>
+        Universidad Tecnológica del Perú (UTP) — Carrera de Ingeniería Industrial
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
